@@ -47,10 +47,6 @@
     "expected": "SKIP",
     "reason": "times out"
   },
-  "elementhandle-convenience.spec.ts::textContent should work on ShadowRoot": {
-    "expected": "FAIL",
-    "reason": "Error: expect(received).toBe(expected) // Object.is equality"
-  },
   "elementhandle-misc.spec.ts::should hover": {
     "expected": "FAIL",
     "reason": "Error: page.evaluate: Error: TypeError: cannot read properties of null (reading 'id') (unknown at :1:52)"
